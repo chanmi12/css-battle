@@ -1,0 +1,57 @@
+<body>
+<div class="container">
+  <div class="circle1"></div>
+  <div class="rect">
+    <div class="inner-circle"></div>
+  </div>
+  <div class="circle2"></div>  
+</div>
+</body>
+  
+<style>
+  body {
+    background-color: #2F434E;
+  }
+  .container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+  }
+  .circle1 {
+    margin-left: 127px;
+    margin-top: 10px;
+    width: 130px;
+    height: 130px;
+    background-color: #F8B140;
+    border-radius: 50%;
+  }
+.rect {
+  margin-left: 142px;
+  margin-top: -25px;
+  width: 100px;
+  height: 85px;
+  background-color: #F8B140;
+  position: relative;  
+  z-index: 10;          
+}
+  .inner-circle {
+    margin-left: 51px;
+    margin-top: -5px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 10px solid #CF6939;
+    position: absolute;
+    transform: translateX(-50%);
+    }
+  
+  .circle2 {
+    margin-left: 127px;
+    margin-top: -40px;
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    background-color: #CF6939;
+    
+  }
+</style>
